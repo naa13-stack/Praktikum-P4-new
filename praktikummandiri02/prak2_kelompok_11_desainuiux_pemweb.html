@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Pemesanan Barang - Kelompok 11</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main class="page">
+  <h1>Form Pemesanan Barang</h1>
+  <nav class="nav" aria-label="Navigasi utama">
+    <a href="#home">Home</a><a href="#generate">Generate Link</a><a href="#history">Transaction History</a><a href="#policy">Policy</a><a href="#logout">Logout</a>
+  </nav>
+  <form action="hasil_pemesanan_barang.html" method="get">
+    <div class="product-layout">
+      <div>
+        <div class="product-placeholder" role="img" aria-label="Tempat gambar barang">Tempat gambar barang</div>
+        <label for="foto">Upload Picture</label>
+        <input id="foto" name="foto" type="file" accept="image/*">
+      </div>
+      <div>
+        <label for="title">Title Here:</label>
+        <input id="title" name="title" type="text" value="MacBook Air E800" required>
+        <label for="description">Description:</label>
+        <textarea id="description" name="description" required>Year: 2009
+Model:
+Condition: Mint</textarea>
+        <label for="account">Account Number:</label>
+        <input id="account" name="account" type="text" value="123-456-789-0" required>
+        <label for="bank">Bank:</label>
+        <select id="bank" name="bank" required>
+          <option value="">Pilih bank</option><option selected>HSBC</option><option>BNI</option><option>BRI</option><option>Mandiri</option><option>BCA</option>
+        </select>
+        <label for="holder">Account Holder:</label>
+        <input id="holder" name="holder" type="text" value="Name Here" required>
+        <label for="transaction">Transaction:</label>
+        <select id="transaction" name="transaction" required>
+          <option value="1">1 person</option><option value="2">2 persons</option><option value="3">3 persons</option>
+        </select>
+        <div class="choice"><input id="mobile-check" type="checkbox" name="send_mobile" value="yes" checked><label for="mobile-check">Send to Mobile Phone</label></div>
+        <div class="choice"><input id="email-check" type="checkbox" name="send_email" value="yes" checked><label for="email-check">Send to Email</label></div>
+      </div>
+    </div>
+    <label for="mobile">Send to Mobile Phone:</label>
+    <input id="mobile" name="mobile" type="tel" value="1234567890, 1234567891" required>
+    <label for="send-email">Send to Email:</label>
+    <input id="send-email" name="email" type="email" value="nama@example.com, teman@example.com" required>
+    <div class="actions">
+      <button class="primary" type="submit">Generate Nobile Link</button>
+      <button type="reset">Reset</button>
+    </div>
+    <p class="note">Contoh data pada form dapat Anda ubah. Form ini dibuat dengan HTML dan CSS tanpa JavaScript, sehingga halaman hasil di bawah merupakan contoh tampilan statis.</p>
+  </form>
+</main>
+</body>
+</html>

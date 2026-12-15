@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Black Goose Bistro | Pemesanan Pizza</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="page">
+  <section class="form-card pizza-card">
+    <h1>Black Goose Bistro | Pizza-on-Demand</h1>
+    <p>Pesan pizza favorit Anda. Pizza akan disiapkan sesuai pilihan di bawah ini.</p>
+    <p class="muted">Isi informasi kontak dan pilih pizza yang Anda inginkan.</p>
+    <form action="pizza-hasil.html" method="get">
+      <fieldset>
+        <legend>Informasi Anda</legend>
+        <label for="nama">Nama:</label>
+        <input id="nama" name="nama" type="text" required>
+        <label for="alamat">Alamat:</label>
+        <input id="alamat" name="alamat" type="text" required>
+        <label for="telepon">Nomor Telepon:</label>
+        <input id="telepon" name="telepon" type="tel" required>
+        <label for="email">Email:</label>
+        <input id="email" name="email" type="email" required>
+        <label for="instruksi">Instruksi Pengiriman:</label>
+        <textarea id="instruksi" name="instruksi" maxlength="400" placeholder="Maksimal 400 karakter"></textarea>
+      </fieldset>
+      <fieldset>
+        <legend>Desain Pizza Anda</legend>
+        <label for="ukuran">Ukuran pizza:</label>
+        <select id="ukuran" name="ukuran" required>
+          <option value="">-- Pilih ukuran --</option>
+          <option>Small</option><option>Medium</option><option>Large</option>
+        </select>
+        <p>Jenis kerak (pilih satu):</p>
+        <div class="choice"><input id="kerak1" type="radio" name="kerak" value="Classic white" required><label for="kerak1">Classic white</label></div>
+        <div class="choice"><input id="kerak2" type="radio" name="kerak" value="Multigrain"><label for="kerak2">Multigrain</label></div>
+        <div class="choice"><input id="kerak3" type="radio" name="kerak" value="Cheese-stuffed crust"><label for="kerak3">Cheese-stuffed crust</label></div>
+        <div class="choice"><input id="kerak4" type="radio" name="kerak" value="Gluten-free"><label for="kerak4">Gluten-free</label></div>
+        <p>Topping (pilih sebanyak yang Anda inginkan):</p>
+        <div class="choice"><input id="t1" type="checkbox" name="topping" value="Red sauce"><label for="t1">Red sauce</label></div>
+        <div class="choice"><input id="t2" type="checkbox" name="topping" value="White sauce"><label for="t2">White sauce</label></div>
+        <div class="choice"><input id="t3" type="checkbox" name="topping" value="Mozzarella Cheese"><label for="t3">Mozzarella Cheese</label></div>
+        <div class="choice"><input id="t4" type="checkbox" name="topping" value="Pepperoni"><label for="t4">Pepperoni</label></div>
+        <div class="choice"><input id="t5" type="checkbox" name="topping" value="Mushrooms"><label for="t5">Mushrooms</label></div>
+        <div class="choice"><input id="t6" type="checkbox" name="topping" value="Peppers"><label for="t6">Peppers</label></div>
+        <div class="choice"><input id="t7" type="checkbox" name="topping" value="Anchovies"><label for="t7">Anchovies</label></div>
+        <label for="jumlah">Jumlah pizza (maksimal 6):</label>
+        <input id="jumlah" name="jumlah" type="number" min="1" max="6" value="1" required>
+      </fieldset>
+      <div class="actions">
+        <button class="primary" type="submit">Bring me a pizza!</button>
+        <button type="reset">Reset</button>
+      </div>
+    </form>
+    <p class="muted"><small>Catatan: halaman hasil contoh bersifat statis karena praktikum ini menggunakan HTML dan CSS saja.</small></p>
+  </section>
+</main>
+</body>
+</html>
